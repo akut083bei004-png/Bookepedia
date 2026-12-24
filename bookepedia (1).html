@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- ============================================================ -->
+<!-- SEO: primary tags                                             -->
+<!-- ============================================================ -->
+<title>Bookepedia: Free Online Summary | Chapter-by-Chapter Book Summaries &amp; Key Lessons</title>
+<meta name="description" content="Bookepedia is a free online library of book summaries. Read every chapter's key lesson, a real-world example, and a linked video for Rich Dad Poor Dad, Ikigai, The 48 Laws of Power, Atomic Habits, The Alchemist, and Think and Grow Rich.">
+<meta name="keywords" content="book summary, free book summaries, chapter summaries, Rich Dad Poor Dad summary, Ikigai summary, 48 Laws of Power summary, Atomic Habits summary, The Alchemist summary, Think and Grow Rich summary, book lessons, bookepedia">
+<meta name="author" content="Bookepedia">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://www.bookepedia.com/">
+<meta name="theme-color" content="#1c1b19">
+
+<!-- Open Graph / social preview -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bookepedia">
+<meta property="og:title" content="Bookepedia: Free Online Summary">
+<meta property="og:description" content="Every chapter, one key lesson at a time — free summaries with real-world examples and video links for six landmark books.">
+<meta property="og:url" content="https://www.bookepedia.com/">
+<meta property="og:locale" content="en_US">
+
+<!-- Twitter card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Bookepedia: Free Online Summary">
+<meta name="twitter:description" content="Chapter-by-chapter book summaries with real-world examples and video links — free, no signup.">
+
+<!-- Favicon (inline, no extra request) -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='16' fill='%231c1b19'/%3E%3Ctext x='50' y='68' font-size='58' text-anchor='middle' fill='%23fdfdfb' font-family='Georgia,serif'%3EB%3C/text%3E%3C/svg%3E">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700;800&family=Literata:ital,opsz,wght@0,7..72,400;1,7..72,400&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --page:#fdfdfb; --ink:#1c1b19; --pencil:#66625b; --rule:#d9d6cf; --pen:#2038a0;
+    --head:'Libre Franklin','Franklin Gothic Medium',Arial,sans-serif;
+    --text:'Literata',Georgia,serif;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--page);color:var(--ink);font:400 1.0625rem/1.7 var(--text)}
+  a{color:var(--pen);text-underline-offset:3px}
+  a:hover{text-decoration-thickness:2px}
+  :focus-visible{outline:3px solid var(--pen);outline-offset:3px}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+  h1,h2,h3,.name{font-family:var(--head)}
+
+  .masthead{display:flex;justify-content:space-between;gap:1rem;padding-top:22px;padding-bottom:14px;border-bottom:2px solid var(--ink)}
+  .name{font-weight:800;font-size:1.25rem}
+  .hero{display:grid;grid-template-columns:1fr 1.1fr;gap:56px;align-items:end;padding-top:64px;padding-bottom:72px}
+  h1{font-size:clamp(2.2rem,4.6vw,3.4rem);line-height:1.08;letter-spacing:-.025em;font-weight:800;margin:0 0 20px}
+  .hero p{margin:0;max-width:40ch}
+
+  /* a pile of books: thicker book = more notes */
+  .pile{display:flex;flex-direction:column;align-items:flex-start;border-bottom:3px solid var(--ink)}
+  .pile a{display:flex;align-items:center;justify-content:space-between;gap:12px;color:#fff;text-decoration:none;
+    font:600 .95rem/1.2 var(--head);padding:6px 18px;border-radius:2px 5px 5px 2px;
+    box-shadow:inset 9px 0 0 rgba(0,0,0,.22),inset 0 -2px 0 rgba(0,0,0,.25);transition:transform .15s}
+  .pile a:hover,.pile a:focus-visible{transform:translateX(10px)}
+  .pile small{font-size:.78rem;font-weight:400;white-space:nowrap}
+
+  .book{display:grid;grid-template-columns:260px minmax(0,1fr);gap:56px;padding-top:56px;padding-bottom:64px;border-top:1px solid var(--ink);scroll-margin-top:8px}
+  .about{align-self:start;position:sticky;top:24px}
+  .about .cloth{display:block;width:44px;height:62px;background:var(--c);border-radius:1px 4px 4px 1px;box-shadow:inset 6px 0 0 rgba(0,0,0,.22);margin-bottom:18px}
+  h2{font-size:1.9rem;line-height:1.12;letter-spacing:-.015em;margin:0 0 6px}
+  .by{margin:0 0 14px;color:var(--pencil);font-style:italic}
+  .about p{font-size:.97rem}
+  .links a{display:block;font:500 .95rem/2 var(--head)}
+
+  h3{font-size:1.3rem;line-height:1.3;margin:0 0 8px}
+  .idea{margin-bottom:40px;max-width:64ch}
+  .idea p{margin:0 0 12px}
+  .story{color:var(--pencil);padding-left:28px}
+  .yt{font:500 .9rem var(--head)}
+
+  .list-title{font:700 1rem var(--head);margin:8px 0 6px}
+  details{border-bottom:1px solid var(--rule)}
+  summary{cursor:pointer;list-style:none;display:flex;gap:14px;padding:11px 0;font:500 1rem/1.45 var(--head)}
+  summary::-webkit-details-marker{display:none}
+  summary::before{content:"+";flex:none;width:.8em;color:var(--pen);font-weight:700}
+  details[open]>summary::before{content:"\2013"}
+  summary:hover{color:var(--pen)}
+  details .body{padding:0 0 18px 28px;max-width:62ch}
+  details .body p{margin:0 0 10px}
+  .more{margin-top:18px;font:600 .95rem var(--head);color:var(--ink);background:none;border:1.5px solid var(--ink);border-radius:3px;padding:8px 16px;cursor:pointer}
+  .more:hover{background:var(--ink);color:var(--page)}
+
+  footer{border-top:2px solid var(--ink);padding-top:24px;padding-bottom:40px;font-size:.9rem;color:var(--pencil)}
+  .skip-link{position:absolute;left:-999px;background:#fff;padding:8px 14px;z-index:5}
+  .skip-link:focus{left:12px;top:12px}
+
+  @media (max-width:760px){
+    .hero,.book{grid-template-columns:minmax(0,1fr);gap:32px}
+    .hero{padding-top:36px;padding-bottom:48px}
+    .about{position:static}
+    .pile a{width:100%!important;margin-left:0!important}
+    .story{padding-left:16px}
+  }
+  @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<a class="skip-link" href="#main-content">Skip to the books</a>
+
+<div class="wrap masthead"><span class="name">Bookepedia</span><span>Free book summaries</span></div>
+
+<header class="wrap hero">
+  <div>
+    <h1>The useful parts of six well-known books.</h1>
+    <p>Short notes in plain language, with examples for the main ideas. Free to read, no signup.</p>
+  </div>
+  <nav class="pile" id="pile" aria-label="Books"></nav>
+</header>
+
+<main id="main-content"></main>
+
+<noscript>
+  <div class="wrap">
+    <h2>Books on Bookepedia</h2>
+    <ul>
+      <li>Rich Dad Poor Dad by Robert Kiyosaki (<a href="https://en.wikipedia.org/wiki/Rich_Dad_Poor_Dad">Wikipedia</a>)</li>
+      <li>Ikigai by Héctor García &amp; Francesc Miralles (<a href="https://en.wikipedia.org/wiki/Ikigai">Wikipedia</a>)</li>
+      <li>The 48 Laws of Power by Robert Greene (<a href="https://en.wikipedia.org/wiki/The_48_Laws_of_Power">Wikipedia</a>)</li>
+      <li>Atomic Habits by James Clear (<a href="https://en.wikipedia.org/wiki/Atomic_Habits">Wikipedia</a>)</li>
+      <li>The Alchemist by Paulo Coelho (<a href="https://en.wikipedia.org/wiki/The_Alchemist_(novel)">Wikipedia</a>)</li>
+      <li>Think and Grow Rich by Napoleon Hill (<a href="https://en.wikipedia.org/wiki/Think_and_Grow_Rich">Wikipedia</a>)</li>
+    </ul>
+    <p>Turn on JavaScript to read the notes.</p>
+  </div>
+</noscript>
+
+<footer class="wrap">
+  Summaries and examples are original condensations for personal reading, not reproductions of the source texts.
+  The examples are illustrations. Chapter video links open a YouTube search.
+</footer>
+
+<script>
+/* ================================================================
+   BOOKEPEDIA — data-driven build
+   All book/chapter content lives in one BOOKS array below. To add
+   a book or a chapter, edit this array only — the header shelf,
+   the catalog nav, every section, every chapter button, the modal
+   content, the per-chapter video-search links, and the SEO JSON-LD
+   are all generated from it. This keeps the whole site accurate,
+   fast to edit, and consistent (single source of truth).
+================================================================= */
+
+const BOOKS = [
+  {
+    id: "rich-dad", title: "Rich Dad Poor Dad", author: "Robert Kiyosaki",
+    kicker: "Personal finance", color: "#2F4B3C",
+    hook: "Two father figures, two philosophies of money — and why the gap between them decides who ends up wealthy.",
+    wiki: "https://en.wikipedia.org/wiki/Rich_Dad_Poor_Dad",
+    video: "https://www.youtube.com/watch?v=_BwHNHKhpW0",
+    chapters: [
+      { title: "Know the difference between an asset and a liability",
+        desc: "An asset puts money in your pocket every month; a liability takes money out, no matter how impressive it looks. Most financial trouble comes from calling liabilities assets.",
+        story: "After his first promotion, Dev took out a loan for a car with leather seats and a badge that impressed his neighbors. His colleague Mira, with a smaller salary, put the same amount into a down payment on a one-bedroom rental unit near the university. Five years on, Mira's tenants had covered her mortgage and her equity had doubled; Dev was still paying off a car worth half what he owed on it." },
+      { title: "Make money work for you, instead of working for money",
+        desc: "Trading hours for a paycheck has a ceiling. Building or buying things that generate income without your constant presence is how income outgrows effort.",
+        story: "A tailor in a small shop had two options every time business picked up: hire himself out for more stitching hours, or buy a second machine and train an apprentice to run it. He chose the machine. Within a year the apprentice's output was paying its own wages and adding a second income stream the tailor didn't have to personally sew for." },
+      { title: "Financial literacy is a taught skill, not a birthright",
+        desc: "Schools rarely teach how money, taxes, and investing actually work, so most people repeat whatever habits they grew up watching — good or bad.",
+        story: "Two siblings inherited equal sums from their grandmother. One spent an afternoon researching index funds and took a weekend course on real estate basics before investing; the other assumed the money would \u201cfigure itself out\u201d and left it in a checking account. Three years later the difference between their balances was almost entirely the cost of not learning." },
+      { title: "Introduction: There Is a Need",
+        desc: "Kiyosaki opens by arguing that schools train people to be employees, not owners, which is why financial struggle so often has nothing to do with income." },
+      { title: "Chapter One: Rich Dad, Poor Dad",
+        desc: "The book's frame: one father chased a stable salary and credentials, the other built a portfolio of businesses and real estate — and their advice about money was almost never the same." },
+      { title: "Lesson Two: Why Teach Financial Literacy?",
+        desc: "Reading a balance sheet matters more than reading a paycheck stub; literacy is what turns income into lasting wealth instead of a bigger lifestyle." },
+      { title: "Lesson Three: Mind Your Own Business",
+        desc: "Keep the job, but stop measuring success by your job title — build an asset column on the side instead of climbing a ladder that someone else owns." },
+      { title: "Lesson Four: The History of Taxes and the Power of Corporations",
+        desc: "Corporations and legal business structures can legally reduce a tax burden that employees, who are taxed before they ever see their pay, usually can't avoid." },
+      { title: "Lesson Five: The Rich Invent Money",
+        desc: "Opportunity is created more often than it's found; financial know-how turns an ordinary situation into a deal that a less-informed person would have walked past." },
+      { title: "Lesson Six: Work to Learn — Don't Work for Money",
+        desc: "Choosing jobs and roles for the skills they teach compounds far more over a career than choosing them purely for the paycheck." },
+      { title: "Overcoming Obstacles",
+        desc: "Kiyosaki names five reasons financially capable people still stay poor: fear, cynicism, laziness, bad habits, and arrogance." },
+      { title: "Getting Started",
+        desc: "Ten concrete habits — from finding a reason bigger than reality to paying yourself first — for training the mind to spot opportunities most people walk past." }
+    ]
+  },
+  {
+    id: "ikigai", title: "Ikigai", author: "Héctor García & Francesc Miralles",
+    kicker: "Purpose &amp; longevity", color: "#2E5F5A",
+    hook: "A reason to get up in the morning, borrowed from the habits of the world's longest-living communities.",
+    wiki: "https://en.wikipedia.org/wiki/Ikigai",
+    video: "https://www.youtube.com/watch?v=-3IrXQMCmsY",
+    chapters: [
+      { title: "Your ikigai sits where passion, skill, need, and reward overlap",
+        desc: "A reason for being isn't just \u201cwhat you love\u201d — it's the narrow overlap of what you love, what you're good at, what people need, and what sustains you.",
+        story: "A retired maths teacher found the first months of retirement flat and directionless. When she started tutoring the children on her street for free two afternoons a week, the aimlessness lifted almost immediately — she was using a skill she'd spent decades honing, something the neighborhood genuinely needed, and she looked forward to it in a way retirement itself hadn't given her." },
+      { title: "Move a little every day and stop eating at 80% full",
+        desc: "Longevity in Okinawa isn't built on extreme diets or gym regimens — it's gentle, daily movement and the discipline of hara hachi bu, stopping before you're stuffed.",
+        story: "A group of retirees in a small village kept a shared garden, walking there and back each morning and tending vegetables for an hour. None of them called it exercise. Decades later, most were still walking that same short route, and doctors visiting the village noted how few of them had the joint and heart problems common elsewhere." },
+      { title: "Small, consistent purpose beats occasional grand effort",
+        desc: "Ikigai is rarely a single dramatic achievement — it's showing up for a small, meaningful task daily, long after the novelty has worn off.",
+        story: "A baker opened his shop at 4 a.m. every day for forty years, not because the income required it — his sons had long offered to support him — but because shaping the morning's first loaf was the part of the day he most looked forward to. Customers said you could taste that he wanted to be there." },
+      { title: "Antiaging Secrets",
+        desc: "Everyday habits from the villagers of Ogimi — unhurried mornings, gardening, staying socially connected — matter more to a long healthy life than any supplement." },
+      { title: "From Logotherapy to Ikigai",
+        desc: "Drawing on Viktor Frankl's idea that meaning, not comfort, is what people need most, the authors argue a sense of purpose is protective even under hardship." },
+      { title: "Flow: Being in the Zone",
+        desc: "Full absorption in a challenging, skill-matched task produces the satisfaction people usually chase through leisure and rest instead." },
+      { title: "Masters of Longevity Speak",
+        desc: "Interviews with centenarians reveal ikigai as something practiced daily in small ways — a garden, a craft, a friendship — not a single grand discovery." },
+      { title: "The Ikigai Diet",
+        desc: "Okinawan eating habits favor variety, plant-forward meals, and portion awareness over restriction — a pattern, not a diet plan." },
+      { title: "Resilience and Wabi-sabi",
+        desc: "Accepting imperfection and impermanence removes the pressure of \u201cgetting it right,\u201d which is often the thing that keeps people from starting at all." },
+      { title: "A Recap: Ten Rules for Staying Young While Living Long",
+        desc: "The book's closing checklist distills everything above into ten practical daily habits, from staying active to never retiring from what gives you purpose." }
+    ]
+  },
+  {
+    id: "48-laws", title: "The 48 Laws of Power", author: "Robert Greene",
+    kicker: "Strategy &amp; influence", color: "#6E2C2C",
+    hook: "A field guide to how power actually moves between people, drawn from centuries of court intrigue, war, and business.",
+    wiki: "https://en.wikipedia.org/wiki/The_48_Laws_of_Power",
+    video: "https://www.youtube.com/watch?v=mr-w0EslJJo",
+    chapters: [
+      { title: "Law 1: Never Outshine the Master",
+        desc: "Making someone above you feel outdone breeds quiet resentment, even if they praise you publicly. Let your value be felt without making their status feel smaller.",
+        story: "Two analysts solved the same pricing problem that had stumped their director for weeks. One presented the fix in a team meeting and let the director announce it to leadership, adding a line about how the director's earlier framework had pointed the way. The other emailed the fix straight to the VP to claim credit. Only the first got staffed on the next big project." },
+      { title: "Law 3: Conceal Your Intentions",
+        desc: "Announcing your plans early gives others time to block, copy, or undercut them. Keep your direction ambiguous until the moment it can't be stopped.",
+        story: "A small studio quietly tested a new app feature with a handful of users under a different name, telling no one outside the team. By the time a competitor caught wind of the idea, the studio had already launched with a year of user feedback baked in — the competitor's rushed copy never caught up." },
+      { title: "Law 9: Win Through Actions, Never Through Argument",
+        desc: "Words invite counter-arguments; results are harder to dispute. A demonstrated outcome persuades people who would never be talked into agreement.",
+        story: "Two consultants both believed a client's checkout flow was losing sales. One built a slide deck and argued the case in three meetings, getting polite nods and no budget. The other quietly ran a two-week pilot on a single product page. When conversions rose 18%, the client asked her to redesign the rest of the site — no argument required." },
+      { title: "Law 2: Never Put Too Much Trust in Friends, Learn to Use Enemies", desc: "Friends can grow envious and grow careless with your secrets; a former enemy, won over, often proves more loyal because they have more to prove." },
+      { title: "Law 4: Always Say Less Than Necessary", desc: "The more you say, the more ordinary and exposed you appear. Powerful people let ambiguity and brevity do the work that over-explaining never does." },
+      { title: "Law 5: So Much Depends on Reputation — Guard It with Your Life", desc: "A strong reputation lets you set the terms of how others treat you; once it cracks, everyone feels free to test and attack you." },
+      { title: "Law 6: Court Attention at All Cost", desc: "Being visible and talked about, for better or worse, beats being competent and invisible — attention is the currency power is traded in." },
+      { title: "Law 7: Get Others to Do the Work for You, but Always Take the Credit", desc: "Use the effort, expertise, and labor of others to accomplish your goals, and always be sure to take the credit for it afterward." },
+      { title: "Law 8: Make Other People Come to You — Use Bait if Necessary", desc: "Forcing the other person to act on your terms and your timeline hands you the advantage that chasing them never would." },
+      { title: "Law 10: Infection: Avoid the Unhappy and Unlucky", desc: "Misery, bad judgment, and bad luck spread through proximity; protect your own trajectory by choosing who you spend the most time near." },
+      { title: "Law 11: Learn to Keep People Dependent on You", desc: "Being needed protects your position better than being liked — make your value hard to replace, not just appreciated." },
+      { title: "Law 12: Use Selective Honesty and Generosity to Disarm Your Victim", desc: "One sincere, disarming gesture can create enough trust to make people stop scrutinizing everything else you do." },
+      { title: "Law 13: Appeal to Self-Interest, Never to Mercy or Gratitude", desc: "People act on what benefits them, not on what they owe you; frame requests around the other person's gain, not your need." },
+      { title: "Law 14: Pose as a Friend, Work as a Spy", desc: "Genuine-seeming warmth is often the fastest way to learn what a rival is actually planning." },
+      { title: "Law 15: Crush Your Enemy Totally", desc: "A defeated rival left with resources and resentment tends to return; Greene argues a half-finished victory is really no victory at all." },
+      { title: "Law 16: Use Absence to Increase Respect and Honor", desc: "Too much availability cheapens your presence; scarcity of access makes people value your time and attention more." },
+      { title: "Law 17: Keep Others in Suspended Terror: Cultivate an Air of Unpredictability", desc: "Being fully predictable makes you easy to plan around; a little calculated unpredictability keeps others cautious and attentive." },
+      { title: "Law 18: Do Not Build Fortresses to Protect Yourself — Isolation Is Dangerous", desc: "Cutting yourself off from information and allies for safety usually leaves you more exposed, not less." },
+      { title: "Law 19: Know Who You're Dealing With — Do Not Offend the Wrong Person", desc: "The same move that lands well with one person can create a lasting enemy in another; read the person before you act." },
+      { title: "Law 20: Do Not Commit to Anyone", desc: "Staying independent and uncommitted keeps your options open and your value as an ally higher than picking a side too early." },
+      { title: "Law 21: Play a Sucker to Catch a Sucker — Seem Dumber Than Your Mark", desc: "Letting someone feel smarter than you often gets you further than proving you're the smartest person in the room." },
+      { title: "Law 22: Use the Surrender Tactic: Transform Weakness into Power", desc: "A well-timed, visible surrender can buy time and sympathy that a losing fight never would." },
+      { title: "Law 23: Concentrate Your Forces", desc: "Spreading effort thin across many fronts dilutes impact; putting full intensity behind one point of leverage produces a stronger result." },
+      { title: "Law 24: Play the Perfect Courtier", desc: "Reading the unwritten rules of an environment — who holds influence, what flatters, what offends — often matters more than raw ability." },
+      { title: "Law 25: Re-Create Yourself", desc: "Defining your own image publicly, rather than letting others define it for you, keeps you in control of how you're perceived." },
+      { title: "Law 26: Keep Your Hands Clean", desc: "Let others carry out the unpleasant parts of a plan so that any blame lands on them instead of you." },
+      { title: "Law 27: Play on People's Need to Believe to Create a Cultlike Following", desc: "Offering a simple, hopeful narrative earns more devoted followers than nuance or complexity ever could." },
+      { title: "Law 28: Enter Action with Boldness", desc: "Hesitation broadcasts doubt; committing decisively, even to a risky move, earns more respect than a cautious half-step." },
+      { title: "Law 29: Plan All the Way to the End", desc: "Thinking through the final outcome before acting prevents the common mistake of winning a moment while losing the goal." },
+      { title: "Law 30: Make Your Accomplishments Seem Effortless", desc: "Visible struggle undercuts how impressive a result looks; concealing the work behind an achievement makes it seem like natural talent." },
+      { title: "Law 31: Control the Options: Get Others to Play with the Cards You Deal", desc: "Offering a limited set of choices, all favorable to you, gives the other person a feeling of freedom while you still control the outcome." },
+      { title: "Law 32: Play to People's Fantasies", desc: "Uncomfortable truths are a harder sell than an appealing story; people are drawn to what flatters their hopes." },
+      { title: "Law 33: Discover Each Man's Thumbscrew", desc: "Everyone has an insecurity, weakness, or need that, once understood, becomes the lever that moves them." },
+      { title: "Law 34: Be Royal in Your Own Fashion: Act Like a King to Be Treated Like One", desc: "People calibrate their treatment of you to how you carry yourself, before they know anything else about you." },
+      { title: "Law 35: Master the Art of Timing", desc: "The right move at the wrong moment fails; patience to wait for the moment when circumstances favor you is itself a skill." },
+      { title: "Law 36: Disdain Things You Cannot Have: Ignoring Them Is the Best Revenge", desc: "Chasing what's out of reach signals weakness; visible indifference denies a rival the satisfaction of your frustration." },
+      { title: "Law 37: Create Compelling Spectacles", desc: "A striking, visible gesture communicates power faster and more memorably than a long explanation ever could." },
+      { title: "Law 38: Think as You Like but Behave Like Others", desc: "Openly unconventional opinions invite suspicion; keeping private beliefs private while conforming outwardly avoids needless conflict." },
+      { title: "Law 39: Stir Up Waters to Catch Fish", desc: "A calm, composed opponent is hard to read; provoking anger or panic in them exposes mistakes you can use." },
+      { title: "Law 40: Despise the Free Lunch", desc: "What's given for free comes with strings or diminished value; paying your own way protects your independence." },
+      { title: "Law 41: Avoid Stepping into a Great Man's Shoes", desc: "A direct successor to someone beloved is judged by an impossible standard; carve a distinct path instead of inviting the comparison." },
+      { title: "Law 42: Strike the Shepherd and the Sheep Will Scatter", desc: "Trouble usually traces back to one influential source; addressing that root cause resolves what looks like many separate problems." },
+      { title: "Law 43: Work on the Hearts and Minds of Others", desc: "Compliance obtained through force is brittle; winning genuine goodwill produces influence that holds up under pressure." },
+      { title: "Law 44: Disarm and Infuriate with the Mirror Effect", desc: "Reflecting someone's own behavior back at them reveals its effect in a way that arguing with them directly rarely achieves." },
+      { title: "Law 45: Preach the Need for Change, but Never Reform Too Much at Once", desc: "Sweeping change too quickly triggers resistance; gradual, visibly-respectful change is more likely to actually stick." },
+      { title: "Law 46: Never Appear Too Perfect", desc: "Flawless success invites envy and quiet sabotage; showing an occasional harmless flaw makes achievement easier for others to accept." },
+      { title: "Law 47: Do Not Go Past the Mark You Aimed For — In Victory, Learn When to Stop", desc: "Overreaching after a win turns a clean success into a drawn-out, riskier fight; knowing when to stop preserves the gain." },
+      { title: "Law 48: Assume Formlessness", desc: "A fixed, predictable strategy becomes a target; staying adaptable and unattached to one approach is the hardest position to attack." }
+    ]
+  },
+  {
+    id: "atomic-habits", title: "Atomic Habits", author: "James Clear",
+    kicker: "Behavior change", color: "#23395B",
+    hook: "Tiny, repeatable changes compound into results that no single burst of motivation ever could.",
+    wiki: "https://en.wikipedia.org/wiki/Atomic_Habits",
+    video: "https://www.youtube.com/watch?v=bGih9fTh2lk",
+    chapters: [
+      { title: "Getting 1% better each day compounds dramatically",
+        desc: "Small improvements look meaningless day to day, but stacked over months they produce outsized results — the same way small declines quietly compound into failure.",
+        story: "A new runner started by adding just one extra minute to her run each week instead of chasing a big mileage goal. It felt almost too easy to matter. A year later she was running an hour further than when she started, without ever having a single week that felt like a struggle to keep up." },
+      { title: "Shape your environment so good habits are the easy default",
+        desc: "Willpower is unreliable; environment isn't. Making a habit obvious and easy to start — or a bad one invisible and inconvenient — changes behavior more than discipline does.",
+        story: "Instead of relying on willpower, a father moved the fruit bowl to the kitchen counter and put the chips in a high cupboard behind the baking trays. Within weeks, snacking habits in the house shifted noticeably — nobody had decided to eat healthier, the easiest option in reach had simply changed." },
+      { title: "Build identity, not just outcomes",
+        desc: "\u201cI'm the kind of person who doesn't skip workouts\u201d sticks longer than \u201cI want to lose ten pounds,\u201d because identity-based habits survive after the original goal is met or forgotten.",
+        story: "One smoker told herself she was \u201ctrying to quit,\u201d which left room to fail. A coworker instead told every offered cigarette, \u201cno thanks, I'm not a smoker.\u201d The phrasing wasn't just wording — reinforced daily, it became true, while \u201ctrying to quit\u201d quietly failed within a month." },
+      { title: "How to Build Better Habits in 4 Simple Steps", desc: "Cue, craving, response, and reward form the feedback loop behind every habit — good or bad — and each stage is a separate lever you can pull." },
+      { title: "The Man Who Didn't Look Right", desc: "Split-second cue recognition, trained by repetition, can save a life or quietly sabotage a diet, depending on what someone's trained to notice." },
+      { title: "Motivation Is Overrated; Environment Often Matters More", desc: "The same person behaves differently in different rooms, because physical context often decides behavior before willpower ever gets involved." },
+      { title: "The Secret to Self-Control", desc: "People with the strongest self-discipline rely on it the least — they simply structure their lives to spend less time in tempting situations." },
+      { title: "How to Make a Habit Irresistible", desc: "Habits paired with something you already crave — temptation bundling — get repeated far more reliably than habits framed as \u201cshoulds.\u201d" },
+      { title: "The Role of Family and Friends in Shaping Habits", desc: "The culture of the group someone joins quietly resets what looks \u201cnormal\u201d to copy, for better habits or worse." },
+      { title: "How to Find and Fix the Causes of Your Bad Habits", desc: "Every craving is a solution to an underlying feeling; changing a habit for good usually means changing the feeling it was solving for." },
+      { title: "Walk Slowly, but Never Backward", desc: "Consistency beats intensity, because a habit that survives a bad day compounds far longer than one that only shows up on good days." },
+      { title: "The Law of Least Effort", desc: "Behavior follows the path of least resistance, so reducing friction on a good habit works better than trying to manufacture more motivation." },
+      { title: "How to Stop Procrastinating Using the Two-Minute Rule", desc: "Shrinking any habit down to something that takes under two minutes removes the biggest reason people never even start." },
+      { title: "How to Make Good Habits Inevitable and Bad Habits Impossible", desc: "Commitment devices lock in future behavior now, before willpower gets a chance to fail later." },
+      { title: "The Cardinal Rule of Behavior Change", desc: "What's immediately rewarded gets repeated, even when it's bad for you long-term; what's immediately punished gets avoided, even when it's good for you." },
+      { title: "How to Stick with Good Habits Every Day", desc: "Visual habit tracking creates tangible evidence of progress, and that evidence becomes its own source of motivation to continue the streak." },
+      { title: "How an Accountability Partner Can Change Everything", desc: "A habit contract with real stakes and a witness makes the cost of skipping feel immediate instead of abstract." },
+      { title: "How to Stay Motivated in Life and Work", desc: "Engagement rises when a task's difficulty closely matches current skill level — the Goldilocks zone between boredom and overwhelm." },
+      { title: "The Truth About Talent (When Genes Matter and When They Don't)", desc: "Genetics don't determine whether someone can succeed, but they do point toward which pursuits are more naturally suited to a given person." },
+      { title: "The Downside of Creating Good Habits", desc: "Once a behavior becomes fully automatic, it stops getting reviewed — pairing habits with periodic reflection keeps mastery from quietly drifting into carelessness." }
+    ]
+  },
+  {
+    id: "alchemist", title: "The Alchemist", author: "Paulo Coelho",
+    kicker: "Fable", color: "#8A6A2F",
+    hook: "A shepherd's journey across the desert becomes a parable for chasing the thing you were made to do.",
+    wiki: "https://en.wikipedia.org/wiki/The_Alchemist_(novel)",
+    video: "https://www.youtube.com/watch?v=b41MXNaFJj0",
+    chapters: [
+      { title: "Pursuing your true calling reshapes what's possible around you",
+        desc: "Committing fully to the work you're meant for tends to surface help, people, and openings that staying safe never would have revealed.",
+        story: "A structural engineer with a stable salary spent years quietly restoring old furniture on weekends. When he finally left his job to do it full-time, clients he'd never met began arriving through word of mouth from people he'd helped years earlier without expecting anything back. The opportunities had been building long before he acted on them." },
+      { title: "The fear of losing what you have is often worse than the risk itself",
+        desc: "People often overestimate how much a leap will cost them and underestimate the cost of never taking it — years spent guarding a comfort that was never as stable as it felt.",
+        story: "A shop owner turned down a chance to expand into a second location for a decade, certain that risking the first shop wasn't worth it. When the building finally came up for sale to someone else, she realized the shop she'd been \u201cprotecting\u201d had barely grown in ten years anyway — the caution had cost her more than the risk ever would have." },
+      { title: "What you learn along the way often matters more than the destination",
+        desc: "The people and setbacks met while chasing a goal frequently teach more than achieving the goal itself — and sometimes redefine what was worth pursuing in the first place.",
+        story: "A young violinist set out to win a prestigious competition abroad and lost in the first round. But the months spent traveling and rehearsing with musicians from other traditions changed how she played entirely — she came home without the trophy but with a style that eventually got her hired by an orchestra the competition alone never would have." },
+      { title: "Prologue: The Story of Narcissus", desc: "A short frame story about a boy who loved his own reflection sets the tone before Santiago's journey even begins, hinting that the desert ahead will reflect back whatever he brings to it." },
+      { title: "Epilogue: The Treasure Was Never Far From Home", desc: "Coelho closes the fable on the idea that the object of a Personal Legend can sit closer than expected — the journey is what makes a person able to recognize it." }
+    ]
+  },
+  {
+    id: "think-grow-rich", title: "Think and Grow Rich", author: "Napoleon Hill",
+    kicker: "Success philosophy", color: "#4B3350",
+    hook: "A study of achievers distilled into principles of desire, persistence, and the company you keep.",
+    wiki: "https://en.wikipedia.org/wiki/Think_and_Grow_Rich",
+    video: "https://www.youtube.com/watch?v=K2CDU1AeAj0",
+    chapters: [
+      { title: "A definite goal with a deadline beats a vague wish",
+        desc: "\u201cI'd like to start a business someday\u201d rarely goes anywhere. A specific target with a date attached forces a plan into existence.",
+        story: "For years, someone told friends he wanted to \u201cwrite a book eventually.\u201d Nothing happened until he wrote down a finish date eight months out and a word count for each week. The vague wish had sat untouched for a decade; the dated plan produced a finished manuscript before the deadline passed." },
+      { title: "Persistence is often the only difference between failure and the edge of success",
+        desc: "Many people quit at the exact point just before a breakthrough, mistaking a difficult stretch for a dead end.",
+        story: "An inventor's early prototype failed test after test for nearly two years, and most of his backers pulled out. He kept refining it anyway. The version that finally worked used almost the same design as the one that had failed a month earlier — the difference was simply that he hadn't stopped." },
+      { title: "A mastermind group multiplies what any one person can achieve alone",
+        desc: "Regularly pooling knowledge and effort with others working toward similar goals produces ideas and opportunities that no individual would reach in isolation.",
+        story: "Four small business owners in the same town began meeting monthly to review each other's numbers and problems honestly. None were competitors, so the advice was blunt and free. Within two years, three of the four had solved problems in their business that they'd each been stuck on alone for far longer." },
+      { title: "Thoughts Are Things", desc: "Hill opens with the claim that a burning desire, repeated in the mind long enough, begins shaping the actions and decisions that make it real." },
+      { title: "Faith", desc: "Believing a goal is genuinely achievable, and visualizing it repeatedly, changes day-to-day behavior in ways doubt never allows." },
+      { title: "Autosuggestion", desc: "Deliberately repeating a written goal aloud, morning and night, is Hill's method for reprogramming which ideas the subconscious accepts as true." },
+      { title: "Specialized Knowledge", desc: "General knowledge alone rarely creates wealth; organized, specific expertise applied toward one definite goal does." },
+      { title: "Imagination", desc: "New ideas are usually old elements recombined; most fortunes trace back to a single synthesized idea rather than one flash of genius." },
+      { title: "Organized Planning", desc: "A goal without an organized plan, built with capable allies, stays a wish no matter how strong the underlying desire is." },
+      { title: "Decision", desc: "Hill found that people who accumulate wealth tend to reach decisions quickly and change their minds slowly — the opposite of what most people do." },
+      { title: "The Mystery of Sex Transmutation", desc: "Hill argues that strong emotional and creative energy can be deliberately redirected from desire into focused, productive work." },
+      { title: "The Subconscious Mind", desc: "It's repeated, emotionalized thought that actually gets planted and acted on by the subconscious — not passive, occasional wishing." },
+      { title: "The Sixth Sense", desc: "Hill describes a trained intuition, built up from practicing the other principles over time, that experienced decision-makers rely on under pressure." }
+    ]
+  }
+];
+
+/* ---------------- helpers ---------------- */
+function slug(str){ return str.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, ""); }
+function esc(str){
+  return String(str).replace(/[&<>]/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;" }[c]));
+}
+
+/* ---------------- render ---------------- */
+const LAWS = "48-laws";
+const lawNum = c => Number((c.title.match(/^Law (\d+)/) || [])[1]);
+
+function videoLink(book, c){
+  const q = encodeURIComponent(`${book.title} ${c.title} summary`);
+  return `<a class="yt" href="https://www.youtube.com/results?search_query=${q}" target="_blank" rel="noopener">Search YouTube for this</a>`;
+}
+const storyHTML = c => c.story ? `<p class="story">For example: ${esc(c.story)}</p>` : "";
+
+function row(book, c, hidden){
+  return `<details${hidden ? " hidden" : ""}><summary>${esc(c.title)}</summary>
+    <div class="body"><p>${esc(c.desc)}</p>${storyHTML(c)}${videoLink(book, c)}</div></details>`;
+}
+
+function bookHTML(book){
+  let ideas = "", list, heading, shown = Infinity;
+  if (book.id === LAWS){
+    list = [...book.chapters].sort((a, b) => lawNum(a) - lawNum(b));
+    heading = "All 48 laws";
+    shown = 10;
+  } else {
+    ideas = book.chapters.slice(0, 3).map(c => `<article class="idea"><h3>${esc(c.title)}</h3>
+      <p>${esc(c.desc)}</p>${storyHTML(c)}${videoLink(book, c)}</article>`).join("");
+    list = book.chapters.slice(3);
+    heading = "From the book";
+  }
+  const more = list.length > shown
+    ? `<button class="more" type="button" onclick="showAll(this)">Show the other ${list.length - shown} laws</button>` : "";
+  return `<section class="wrap book" id="${book.id}" style="--c:${book.color}">
+    <div class="about">
+      <span class="cloth" aria-hidden="true"></span>
+      <h2>${esc(book.title)}</h2>
+      <p class="by">${esc(book.author)}</p>
+      <p>${esc(book.hook)}</p>
+      <div class="links">
+        <a href="${book.video}" target="_blank" rel="noopener">Watch a video summary</a>
+        <a href="${book.wiki}" target="_blank" rel="noopener">Read about it on Wikipedia</a>
+      </div>
+    </div>
+    <div>${ideas}<h3 class="list-title">${heading}</h3>
+      ${list.map((c, i) => row(book, c, i >= shown)).join("")}${more}
+    </div>
+  </section>`;
+}
+
+function showAll(btn){
+  const hidden = btn.parentElement.querySelectorAll("details[hidden]");
+  hidden.forEach(d => d.hidden = false);
+  hidden[0].querySelector("summary").focus();
+  btn.remove();
+}
+
+function renderPile(){
+  const widths = [88, 78, 100, 94, 74, 84];  /* uneven, like a real stack */
+  document.getElementById("pile").innerHTML = BOOKS.map((b, i) =>
+    `<a href="#${b.id}" style="background:${b.color};width:${widths[i % widths.length]}%;min-height:${34 + b.chapters.length}px;margin-left:${(i * 7) % 4}%">
+      <span>${esc(b.title)}</span><small>${b.chapters.length} notes</small></a>`).join("");
+}
+
+/* ---------------- SEO: inject JSON-LD structured data ---------------- */
+function injectStructuredData(){
+  const itemList = {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "name": "Book summaries on Bookepedia",
+    "itemListElement": BOOKS.map((b, i) => ({
+      "@type": "ListItem",
+      "position": i + 1,
+      "item": {
+        "@type": "Book",
+        "name": b.title,
+        "author": { "@type": "Person", "name": b.author },
+        "url": "https://www.bookepedia.com/#" + b.id,
+        "sameAs": b.wiki,
+        "numberOfPages": undefined
+      }
+    }))
+  };
+  const website = {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Bookepedia",
+    "alternateName": "Bookepedia: Free Online Summary",
+    "url": "https://www.bookepedia.com/",
+    "description": "Free online, chapter-by-chapter book summaries with real-world examples and linked videos."
+  };
+  [website, itemList].forEach(obj => {
+    const s = document.createElement("script");
+    s.type = "application/ld+json";
+    s.textContent = JSON.stringify(obj);
+    document.head.appendChild(s);
+  });
+}
+
+/* ---------------- boot ---------------- */
+function renderAll(){
+  renderPile();
+  document.getElementById("main-content").innerHTML = BOOKS.map(bookHTML).join("");
+  injectStructuredData();
+  if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
+}
+renderAll();
+</script>
+
+</body>
+</html>
